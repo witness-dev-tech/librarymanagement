@@ -1,0 +1,19 @@
+{
+  "name": "fabrice_witness_national_practical_exam",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "client": "cd frontend_project && npm run dev",
+    "server": "cd backend_project && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrentia": "^9.2.1"
+  }
+}

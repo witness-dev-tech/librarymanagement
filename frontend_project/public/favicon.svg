@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <filter id="soft-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#4f46e5" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect x="32" y="32" width="448" height="448" rx="120" fill="url(#bg-gradient)" filter="url(#soft-glow)" />
+
+  <g transform="translate(112, 120)" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M144,240 C90,210 40,210 0,240 L0,40 C40,10 90,10 144,40 Z" fill="#ffffff" fill-opacity="0.1" />
+    <path d="M144,240 C198,210 248,210 288,240 L288,40 C248,10 198,10 144,40 Z" fill="#ffffff" fill-opacity="0.1" />
+    <line x1="144" y1="40" x2="144" y2="240" stroke-width="24" />
+    
+    <line x1="40" y1="95" x2="100" y2="95" stroke-width="20" stroke-opacity="0.8" />
+    <line x1="40" y1="145" x2="100" y2="145" stroke-width="20" stroke-opacity="0.8" />
+    
+    <line x1="188" y1="95" x2="248" y2="95" stroke-width="20" stroke-opacity="0.8" />
+    <line x1="188" y1="145" x2="248" y2="145" stroke-width="20" stroke-opacity="0.8" />
+  </g>
+
+  <circle cx="360" cy="352" r="64" fill="#ffffff" />
+  <circle cx="360" cy="336" r="24" fill="#4f46e5" />
+  <path d="M324,380 C324,360 340,352 360,352 C380,352 396,360 396,380" fill="none" stroke="#4f46e5" stroke-width="12" stroke-linecap="round" />
+</svg>
